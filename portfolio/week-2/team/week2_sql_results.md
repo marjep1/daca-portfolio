@@ -1042,3 +1042,9 @@
 | uhendamist_vajavad_read |
 | ----------------------- |
 | 252                     |
+
+
+## Duplikaatsete emailide ja ridade arv
+| duplicate_email_count | duplicate_email_rows |
+| --------------------- | -------------------- |
+| 128                   | 258                  |
